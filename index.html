@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/farlight/
-  Source: https://github.com/8bsite/glamping-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Farlight — Glamping on Four Dark-Sky Ridges · Demo by Digital Motion</title>
 <meta name="description" content="Glass-walled cabins, domes, pods and canvas suites set alone on four dark-sky ridges of the high desert. Arrive before sunset, switch off the porch light and let the sky do the rest.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Farlight — Glamping on Four Dark-Sky Ridges">
 <meta property="og:description" content="Glass-walled cabins, domes, pods and canvas suites set alone on four dark-sky ridges of the high desert. Arrive before sunset, switch off the porch light and let the sky do the rest.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/gabarito/v9/QGYwz_0dZAGKJJ4t3FFkc3Q8AkNP9Pj20cKEEQgs.woff2" as="font" type="font/woff2" crossorigin>
@@ -111,8 +104,8 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
-<style data-8b-part="tokens">
+<style data-site-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #eef0f7;
@@ -136,7 +129,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 @font-face { font-family: "Gabarito Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 97.7%; ascent-override: 96.2%; descent-override: 26.6%; line-gap-override: 0%; }
 @font-face { font-family: "Gabarito Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 90%; ascent-override: 104.4%; descent-override: 28.9%; line-gap-override: 0%; }
@@ -155,12 +148,12 @@ button { cursor: pointer; }
 ::selection { background: var(--color-7); color: var(--color-2); }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-2); font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-size: clamp(56px, 9.6vw, 150px); font-weight: 500; line-height: .92; letter-spacing: -.035em; text-transform: none; font-style: normal; }
@@ -221,16 +214,16 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="section:navigation">
+<style data-site-part="section:navigation">
 @layer sections {
 #navigation .nav__bar { position: fixed; z-index: 40; top: calc(var(--space-1) + 18px); left: calc(var(--space-1) + 18px); right: calc(var(--space-1) + 18px); display: flex; justify-content: space-between; align-items: center; gap: 12px; pointer-events: none; transition: transform .55s cubic-bezier(.6, 0, .2, 1); }
 #navigation .nav__bar > * { pointer-events: auto; }
-:root #navigation .nav__bar:where(#navigation .nav__bar[data-8b-hidden]) { transform: translateY(calc(-100% - var(--space-1) - 28px)); }
+:root #navigation .nav__bar:where(#navigation .nav__bar[data-site-hidden]) { transform: translateY(calc(-100% - var(--space-1) - 28px)); }
 #navigation .nav__brand { padding-left: 14px; font-family: var(--font-1); font-size: 19px; letter-spacing: -.01em; }
 #navigation .nav__brand .m-mark { color: var(--color-2); }
 #navigation .nav__end { display: flex; align-items: center; gap: 10px; }
@@ -259,7 +252,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 @layer base { #navigation :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
 #opening { position: relative; --op-title-size: clamp(54px, 9.6vw, 150px); --op-title-top: clamp(110px, 15vh, 150px); --op-drift-s: 1.09; --op-drift-x: 48px; --op-photo-x: .5; --op-photo-ratio: calc(4 / 3); }
 #opening .op__stage { position: sticky; top: 0; height: 100svh; min-height: 560px; overflow: hidden; background: var(--color-1); }
@@ -352,7 +345,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:ridges">
+<style data-site-part="section:ridges">
 @layer sections {
 #ridges { padding: var(--space-3) var(--space-2) var(--space-2); background: var(--color-1); overflow-x: clip; }
 #ridges .ridges__head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: end; gap: 24px 48px; max-width: 1320px; margin: 0 auto clamp(40px, 6vw, 80px); }
@@ -377,7 +370,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 #ridges .ridges-stage-room { display: contents; }
 }
 </style>
-<style data-8b-part="section:stays">
+<style data-site-part="section:stays">
 @layer sections {
 #stays { padding: var(--space-3) var(--space-2); background: var(--color-1); overflow-x: clip; }
 #stays .stays__head { max-width: 1320px; margin: 0 auto clamp(40px, 6vw, 88px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 48px; align-items: end; }
@@ -403,7 +396,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:night">
+<style data-site-part="section:night">
 @layer sections {
 #night { position: relative; background: var(--color-8); color: var(--color-2); }
 #night .night__ground { display: none; }
@@ -428,7 +421,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:table">
+<style data-site-part="section:table">
 @layer sections {
 #table { padding: var(--space-3) var(--space-2); background: var(--color-1); }
 #table .table__head { max-width: 1320px; margin: 0 auto clamp(40px, 6vw, 80px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 24px 48px; }
@@ -460,7 +453,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:hosts">
+<style data-site-part="section:hosts">
 @layer sections {
 #hosts { padding: var(--space-3) var(--space-2); background: var(--color-3); }
 #hosts .hosts__head { max-width: 1320px; margin: 0 auto clamp(40px, 6vw, 88px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 24px 48px; }
@@ -478,7 +471,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:pledge">
+<style data-site-part="section:pledge">
 @layer sections {
 #pledge { padding: var(--space-3) var(--space-2); background: var(--color-4); color: var(--color-3); }
 #pledge :focus-visible { outline-color: var(--color-7); }
@@ -496,7 +489,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:arrival">
+<style data-site-part="section:arrival">
 @layer sections {
 #arrival { padding: var(--space-3) var(--space-2); background: var(--color-1); }
 #arrival .arrival__head { max-width: 1320px; margin: 0 auto clamp(40px, 6vw, 80px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 24px 48px; }
@@ -520,7 +513,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:notes">
+<style data-site-part="section:notes">
 @layer sections {
 #notes { padding: var(--space-2); background: var(--color-1); }
 #notes .notes__stage { position: relative; max-width: calc(1320px + 2 * var(--space-2)); margin: 0 auto; overflow: hidden; border: 8px solid var(--color-3); border-radius: var(--radius-1); background: var(--color-4); color: var(--color-3); padding: clamp(72px, 9vw, 128px) clamp(20px, 4vw, 56px); }
@@ -546,7 +539,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { padding: var(--space-3) var(--space-2); background: var(--color-1); }
 #faq .faq__inner { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 48px clamp(40px, 6vw, 112px); }
@@ -576,7 +569,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact { position: relative; padding: var(--space-3) var(--space-2); background: var(--color-8); color: var(--color-2); }
 #contact .contact__ground { display: none; }
@@ -600,7 +593,7 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { padding: clamp(72px, 9vw, 120px) var(--space-2) var(--space-1); background: var(--color-4); color: var(--color-3); overflow: hidden; }
 #footer :focus-visible { outline-color: var(--color-7); }
@@ -623,18 +616,18 @@ textarea.m-field-2__control { min-height: 116px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-expo-out: linear(0, 0.086 1.3%, 0.1291 2%, 0.1702 2.7%, 0.2463 4.1%, 0.3201 5.6%, 0.3864 7.1%, 0.4501 8.7%, 0.5071 10.3%, 0.5612 12%, 0.6122 13.8%, 0.6574 15.6%, 0.7016 17.6%, 0.7404 19.6%, 0.776 21.7%, 0.8084 23.9%, 0.8376 26.2%, 0.8648 28.7%, 0.8861 31%, 0.9058 33.5%, 0.9231 36.1%, 0.9385 38.9%, 0.9516 41.8%, 0.9629 44.9%, 0.9723 48.2%, 0.98 51.7%, 0.9903 59%, 0.9964 68%, 0.9991 79.6%, 1); --ease-expo-inout: linear(0, 0.0018 16%, 0.0048 20.5%, 0.0101 24.2%, 0.0187 27.6%, 0.031 30.6%, 0.0475 33.3%, 0.0681 35.7%, 0.0824 37%, 0.0979 38.2%, 0.116 39.4%, 0.1353 40.5%, 0.1577 41.6%, 0.181 42.6%, 0.2077 43.6%, 0.2349 44.5%, 0.2657 45.4%, 0.2965 46.2%, 0.3308 47%, 0.3641 47.7%, 0.4009 48.4%, 0.4354 49%, 0.4731 49.6%, 0.5462 50.7%, 0.5991 51.6%, 0.6309 52.2%, 0.66 52.8%, 0.6869 53.4%, 0.7155 54.1%, 0.745 54.9%, 0.7714 55.7%, 0.7979 56.6%, 0.8215 57.5%, 0.8423 58.4%, 0.8628 59.4%, 0.8807 60.4%, 0.8979 61.5%, 0.914 62.7%, 0.9288 64%, 0.9422 65.4%, 0.9533 66.8%, 0.963 68.3%, 0.9719 70%, 0.9851 73.7%, 0.9929 77.6%, 0.9975 82.5%, 0.9994 88.7%, 1); }
-[data-8b-motion~="rise"] .line__in { animation-name: motion-rise-line-in-translate; animation-duration: 1.05s; animation-delay: calc(0s + 0.12s * var(--i)); animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rise"].is-in .line__in { animation-play-state: running; }
-[data-8b-motion~="horizon"] { animation-name: motion-horizon-clippath; animation-duration: 1.25s; animation-delay: 0s; animation-timing-function: var(--ease-expo-inout); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="horizon"].is-in { animation-play-state: running; }
-[data-8b-motion~="horizon"] img { animation-name: motion-horizon-img-scale; animation-duration: 1.6s; animation-delay: 0.15s; animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="horizon"].is-in img { animation-play-state: running; }
-[data-8b-motion~="frost"] { animation-duration: 1.1s; animation-delay: 0s; animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="frost"].is-in { animation-play-state: running; }
+[data-site-motion~="rise"] .line__in { animation-name: motion-rise-line-in-translate; animation-duration: 1.05s; animation-delay: calc(0s + 0.12s * var(--i)); animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rise"].is-in .line__in { animation-play-state: running; }
+[data-site-motion~="horizon"] { animation-name: motion-horizon-clippath; animation-duration: 1.25s; animation-delay: 0s; animation-timing-function: var(--ease-expo-inout); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="horizon"].is-in { animation-play-state: running; }
+[data-site-motion~="horizon"] img { animation-name: motion-horizon-img-scale; animation-duration: 1.6s; animation-delay: 0.15s; animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="horizon"].is-in img { animation-play-state: running; }
+[data-site-motion~="frost"] { animation-duration: 1.1s; animation-delay: 0s; animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="frost"].is-in { animation-play-state: running; }
 @keyframes motion-rise-line-in-translate { 0% { translate: 0px calc(108% + 0.1296em); } 100% { translate: 0px 0px; } }
 @keyframes motion-horizon-clippath { 0% { clip-path: inset(64% 0% 34% round 24px); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
 @keyframes motion-horizon-img-scale { 0% { scale: 1.18; } 100% { scale: 1; } }
@@ -645,15 +638,15 @@ html { --ease-expo-out: linear(0, 0.086 1.3%, 0.1291 2%, 0.1702 2.7%, 0.2463 4.1
 @keyframes motion-frost-filter-d { 0% { filter: blur(10px); } 99.998% { filter: blur(0px); } 100% { filter: none; } }
 @keyframes motion-frost-filter-m { 0% { filter: none; animation-timing-function: linear(0, 0.086 1.3%, 0.1291 2%, 0.1702 2.7%, 0.2463 4.1%, 0.3201 5.6%, 0.3864 7.1%, 0.4501 8.7%, 0.5071 10.3%, 0.5612 12%, 0.6122 13.8%, 0.6574 15.6%, 0.7016 17.6%, 0.7404 19.6%, 0.776 21.7%, 0.8084 23.9%, 0.8376 26.2%, 0.8648 28.7%, 0.8861 31%, 0.9058 33.5%, 0.9231 36.1%, 0.9385 38.9%, 0.9516 41.8%, 0.9629 44.9%, 0.9723 48.2%, 0.98 51.7%, 0.9903 59%, 0.9964 68%, 0.9991 79.6%, 1); } 100% { filter: none; } }
 @media (min-width: 1024px) {
-  [data-8b-motion~="frost"] { animation-name: motion-frost-translate-d, motion-frost-opacity, motion-frost-visibility, motion-frost-filter-d; animation-timing-function: var(--ease-expo-out), var(--ease-expo-out), linear, var(--ease-expo-out); }
+  [data-site-motion~="frost"] { animation-name: motion-frost-translate-d, motion-frost-opacity, motion-frost-visibility, motion-frost-filter-d; animation-timing-function: var(--ease-expo-out), var(--ease-expo-out), linear, var(--ease-expo-out); }
 }
 @media (max-width: 1023px) {
-  [data-8b-motion~="frost"] { animation-name: motion-frost-translate-m, motion-frost-opacity, motion-frost-visibility, motion-frost-filter-m; animation-timing-function: var(--ease-expo-out), var(--ease-expo-out), linear, linear; }
+  [data-site-motion~="frost"] { animation-name: motion-frost-translate-m, motion-frost-opacity, motion-frost-visibility, motion-frost-filter-m; animation-timing-function: var(--ease-expo-out), var(--ease-expo-out), linear, linear; }
 }
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --opening-sink-p { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
@@ -714,7 +707,7 @@ html { --ease-expo-out: linear(0, 0.086 1.3%, 0.1291 2%, 0.1702 2.7%, 0.2463 4.1
 }
 }
 </style>
-<style data-8b-part="scene:ridges" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:ridges" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #ridges .ridges__stage { height: calc(100svh - 2 * var(--space-2)); min-height: 520px; }
@@ -774,7 +767,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:stays" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:stays" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --stays-article-m-surface-2-tx { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --stays-article-m-surface-2-ty { syntax: '<number>'; inherits: true; initial-value: 0.156; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -802,7 +795,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:night" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:night" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #night { background: none; }
@@ -831,7 +824,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:hosts" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:hosts" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #hosts .hosts__list { view-timeline: --hosts-t1 block; view-timeline-inset: 0; }
@@ -849,7 +842,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:pledge" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:pledge" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #pledge .pledge__rules > li { view-timeline: --pledge-item block; view-timeline-inset: 0; }
@@ -862,7 +855,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:notes" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:notes" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #notes .notes__stage { view-timeline: --notes-t1 block; view-timeline-inset: 0; }
@@ -888,7 +881,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:contact" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:contact" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #contact { background: none; }
@@ -909,8 +902,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </head>
 <body>
 <!-- navigation: a floating pill with the logo mark and name, a Book a stay pill and a menu button; a full-screen menu panel with eight section links, hours and phone -->
-<header id="navigation" class="nav" data-8b-section="navigation">
-  <div class="nav__bar" data-8b-bar="hide" data-8b-bar-after="72px">
+<header id="navigation" class="nav" data-site-section="navigation">
+  <div class="nav__bar" data-site-bar="hide" data-site-bar-after="72px">
     <a class="m-btn-2 nav__brand" href="#opening"><span class="m-mark" aria-hidden="true"></span><span class="m-btn-2__label"><span class="m-btn-2__text">Farlight</span></span></a>
     <div class="nav__end">
       <a class="m-btn-2 nav__book" href="#contact"><span class="m-btn-2__label"><span class="m-btn-2__text">Book a stay</span></span><svg class="m-btn-2__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
@@ -921,7 +914,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <div class="nav__panel" role="dialog" aria-modal="true" aria-label="Menu">
       <button class="m-icon nav__close" type="button" popovertarget="menu" popovertargetaction="hide" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="sr-only">Close the menu</span></button>
       <nav aria-label="Main">
-        <ul class="nav__links" data-8b-items>
+        <ul class="nav__links" data-site-items>
           <li><a class="m-link" href="#ridges">Ridges</a></li>
           <li><a class="m-link" href="#stays">Stays</a></li>
           <li><a class="m-link" href="#night">One night</a></li>
@@ -933,7 +926,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </ul>
       </nav>
       <div class="nav__foot">
-        <p class="m-text">Hosts answer from 8 am to 8 pm, <a data-8b-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a></p>
+        <p class="m-text">Hosts answer from 8 am to 8 pm, <a data-site-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a></p>
         <a class="m-btn-2" href="#contact"><span class="m-btn-2__label"><span class="m-btn-2__text">Book a stay</span></span><svg class="m-btn-2__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </div>
     </div>
@@ -941,7 +934,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </header>
 <main>
 <!-- opening: a dusk photo window with the heading set behind a cabin, a stay finder pill, floating cards and a rail; below it the sentence "Lights Out. Sky On." (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section id="opening" data-site-section="opening" aria-labelledby="opening-title">
   <div class="op__stage">
     <div class="op__rim" aria-hidden="true"></div>
     <div class="op__window">
@@ -954,10 +947,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
           </div>
         </div>
         <div class="op__title-wrap">
-          <h1 class="m-text-2 op__title" id="opening-title" data-8b-box="op-head@section">Out Past<br> The Lights</h1>
+          <h1 class="m-text-2 op__title" id="opening-title" data-site-box="op-head@section">Out Past<br> The Lights</h1>
         </div>
         <div class="op__layer op__fg" aria-hidden="true">
-          <div class="op__drift" data-8b-box="op-fg@section">
+          <div class="op__drift" data-site-box="op-fg@section">
             <img src="https://images.unsplash.com/photo-1781795095622-ca97592f416a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBjYWJpbiUyMHNub3clMjBkdXNrfGVufDF8MHx8fDE3OTE0MTMyNzJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" alt="" width="1600" height="1200">
             <span class="op__glow"></span>
             <span class="op__shade"></span>
@@ -970,14 +963,14 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <div class="op__ui">
       <div class="op__in-rail">
         <nav class="op__rail" aria-label="Sections">
-          <ul data-8b-items>
+          <ul data-site-items>
             <li><a class="m-icon" href="#opening" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20h-5.5v-5h-5v5H4z"/></svg><span class="sr-only">Top of the page</span></a></li>
             <li><a class="m-icon" href="#stays"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><span class="sr-only">Find a stay</span></a></li>
             <li><a class="m-icon" href="#ridges"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="sr-only">The four ridges</span></a></li>
             <li><a class="m-icon" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H10l-5 4z"/></svg><span class="sr-only">Write to us</span></a></li>
             <li><a class="op__avatar" href="#hosts"><img src="https://images.unsplash.com/photo-1605762830970-ab1104c9b0a6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8d29tYW4lMjBoaWtlciUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDF8fHwxNzkxNDEzMzcyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=330&amp;q=60" alt="Mara, the Snowline host" width="1600" height="2178"></a></li>
           </ul>
-          <ul data-8b-items>
+          <ul data-site-items>
             <li><a class="m-icon" href="#arrival"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20c0-5 12-3 12-9S8 8 8 4"/><circle cx="8" cy="4" r="1"/><circle cx="6" cy="20" r="1"/></svg><span class="sr-only">Getting there</span></a></li>
             <li><a class="m-icon" href="#night"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/></svg><span class="sr-only">One night</span></a></li>
             <li><a class="m-icon" href="#faq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3.2 2.1c-.7.3-1 .8-1 1.5v.6M12 16.6v.1"/></svg><span class="sr-only">Questions</span></a></li>
@@ -985,7 +978,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </nav>
       </div>
       <div class="op__in-search">
-        <form data-8b-placeholder="form" class="op__search" action="#contact" aria-label="Find a stay">
+        <form data-site-placeholder="form" class="op__search" action="#contact" aria-label="Find a stay">
           <label class="m-field"><span class="m-field__label">Ridge</span><select class="m-field__control" name="ridge"><option>Snowline</option><option>Red Bench</option><option>Salt Rim</option><option>Juniper Mesa</option><option>Any ridge</option></select></label>
           <label class="m-field"><span class="m-field__label">Stay</span><select class="m-field__control" name="stay"><option>Rim cabin</option><option>Glass dome</option><option>Shell pod</option><option>Canvas suite</option></select></label>
           <label class="m-field"><span class="m-field__label">Nights</span><select class="m-field__control" name="nights"><option>2 nights</option><option>1 night</option><option>3 nights</option><option>5 nights</option></select></label>
@@ -1001,7 +994,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
           <p class="m-text">Every stay faces open sky, 400 metres from the next. Pick a ridge, a roof and the nights.</p>
           <div class="op__count">
             <p><span class="op__figure">38</span><span class="m-text-5">stays on four ridges</span></p>
-            <ul class="op__thumbs" data-8b-items>
+            <ul class="op__thumbs" data-site-items>
               <li><img srcset="https://images.unsplash.com/photo-1783696521772-e3ba2c4ef0b5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1020&amp;q=60 1020w, https://images.unsplash.com/photo-1783696521772-e3ba2c4ef0b5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60 1290w" sizes="(max-width: 767px) 340px, 101vw" src="https://images.unsplash.com/photo-1783696521772-e3ba2c4ef0b5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60" alt="A glass dome lit from inside at night" width="1600" height="1067"></li>
               <li><img srcset="https://images.unsplash.com/photo-1762255126293-7bd86413780d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1020&amp;q=60 1020w, https://images.unsplash.com/photo-1762255126293-7bd86413780d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60 1290w" sizes="(max-width: 767px) 340px, 101vw" src="https://images.unsplash.com/photo-1762255126293-7bd86413780d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60" alt="Inside a shell pod with a curved window" width="1600" height="1067"></li>
               <li><img srcset="https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1020&amp;q=60 1020w, https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60 1290w" sizes="(max-width: 767px) 340px, 101vw" src="https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60" alt="A canvas suite lit by a bedside lamp" width="1600" height="1067"></li>
@@ -1018,7 +1011,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
           </div>
           <p class="m-text-5 op__addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.4-6-11a6 6 0 0 1 12 0c0 5.6-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span>Snowline Ridge, Eastern Sierra</span></p>
           <p class="m-text">A black timber cabin with one wall of glass facing the range. Wood stove, deep bath and a bed you can watch the sky from.</p>
-          <ul class="op__specs" data-8b-items>
+          <ul class="op__specs" data-site-items>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>34 m² inside</span></li>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16h18M5 16V9h14v7M3 16v3M21 16v3"/></svg><span>60 m² deck</span></li>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V8M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/></svg><span>1 king bed</span></li>
@@ -1032,7 +1025,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   <div class="op__night-screen">
     <img class="op__night-photo" src="https://images.unsplash.com/photo-1662747975359-9c40ddd55551?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8bWlsa3klMjB3YXklMjBkZXNlcnR8ZW58MXwwfHx8MTc5MTQxMzI3NXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" alt="The Milky Way over a dark desert with a few warm camp lights on the horizon" width="1600" height="1067" fetchpriority="low">
     <div class="op__night-copy">
-      <h2 class="m-text-3" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">Lights Out.<br> Sky On.</h2>
+      <h2 class="m-text-3" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">Lights Out.<br> Sky On.</h2>
       <p class="m-text-6">No streetlights for forty miles, amber lamps at knee height and glass over every bed. Our four ridges sit under some of the darkest skies left in the country, and we keep them that way.</p>
       <a class="m-link" href="#night">Spend one night with us, light by light</a>
     </div>
@@ -1040,20 +1033,20 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- ridges: four ridge windows held in one frame, each opening from a horizon slit over the last, with a card of name, place and facts (animation: scene:ridges) -->
-<section id="ridges" data-8b-section="ridges" aria-labelledby="ridges-title">
+<section id="ridges" data-site-section="ridges" aria-labelledby="ridges-title">
   <div class="ridges__head">
-    <h2 class="m-text-3" id="ridges-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">Four Ridges,<br> One Rule</h2>
+    <h2 class="m-text-3" id="ridges-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">Four Ridges,<br> One Rule</h2>
     <p class="m-text-6">Every Farlight stay sits on high ground with nothing between the bed and the horizon. Six to twelve stays a ridge, never more, and never in sight of each other.</p>
   </div>
   <div class="ridges-stage-room"><div class="ridges__stage">
-    <ol class="ridges__list" data-8b-items data-8b-fixed="4">
+    <ol class="ridges__list" data-site-items data-site-fixed="4">
       <li class="ridge">
         <div class="m-frame ridge__frame"><img src="https://images.unsplash.com/photo-1789371385139-8e9d40471278?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTN8fHRlbnQlMjBibHVlJTIwaG91cnxlbnwxfDB8fHwxNzkxNDEzMjcxfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" alt="Two small tents on a rocky slope under snow-capped peaks at golden hour" width="1600" height="1067" loading="lazy"></div>
         <article class="m-surface-2 ridge__card">
           <p class="m-text-5 ridge__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.4-6-11a6 6 0 0 1 12 0c0 5.6-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span>Eastern Sierra, California · 2,450 m</span></p>
           <h3 class="ridge__name">Snowline</h3>
           <p class="m-text">Black timber cabins on a snowfield under the range. Wood stoves, deep baths and skis by the door from December to April.</p>
-          <ul class="ridge__facts" data-8b-items>
+          <ul class="ridge__facts" data-site-items>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/></svg><span>12 stays</span></li>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span>3 h 40 from Reno</span></li>
           </ul>
@@ -1065,7 +1058,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
           <p class="m-text-5 ridge__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.4-6-11a6 6 0 0 1 12 0c0 5.6-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span>Southern Utah · 1,900 m</span></p>
           <h3 class="ridge__name">Red Bench</h3>
           <p class="m-text">Glass domes on a sandstone shelf, red rock below and snow on the peaks behind. The darkest sky of the four, and the quietest.</p>
-          <ul class="ridge__facts" data-8b-items>
+          <ul class="ridge__facts" data-site-items>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/></svg><span>8 stays</span></li>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span>2 h 50 from St. George</span></li>
           </ul>
@@ -1077,7 +1070,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
           <p class="m-text-5 ridge__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.4-6-11a6 6 0 0 1 12 0c0 5.6-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span>Great Basin, Nevada · 1,700 m</span></p>
           <h3 class="ridge__name">Salt Rim</h3>
           <p class="m-text">Shell pods along the edge of an old lakebed. Flat to every horizon, so the sky starts at your feet and the sunsets last twice as long.</p>
-          <ul class="ridge__facts" data-8b-items>
+          <ul class="ridge__facts" data-site-items>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/></svg><span>10 stays</span></li>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span>3 h from Las Vegas</span></li>
           </ul>
@@ -1089,7 +1082,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
           <p class="m-text-5 ridge__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.4-6-11a6 6 0 0 1 12 0c0 5.6-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span>Northern Arizona · 2,100 m</span></p>
           <h3 class="ridge__name">Juniper Mesa</h3>
           <p class="m-text">Canvas suites among junipers and yucca, a short walk from the rim. The mildest winters of the four and the best ridge for families.</p>
-          <ul class="ridge__facts" data-8b-items>
+          <ul class="ridge__facts" data-site-items>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/></svg><span>8 stays</span></li>
             <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span>1 h 30 from Flagstaff</span></li>
           </ul>
@@ -1100,19 +1093,19 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- stays: four stay windows, each with a frosted spec card gliding across the photo (animation: scene:stays) -->
-<section id="stays" data-8b-section="stays" aria-labelledby="stays-title">
+<section id="stays" data-site-section="stays" aria-labelledby="stays-title">
   <div class="stays__head">
-    <h2 class="m-text-3" id="stays-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">Four Ways To<br> Sleep Outside</h2>
+    <h2 class="m-text-3" id="stays-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">Four Ways To<br> Sleep Outside</h2>
     <p class="m-text-6">Every roof is built to be looked through. Beds face the glass, lamps sit low, and the heating works on the coldest night of the year.</p>
   </div>
-  <ul class="stays__list" data-8b-items data-8b-fixed="4">
-    <li class="stay" data-8b-box="stays-m2@section">
+  <ul class="stays__list" data-site-items data-site-fixed="4">
+    <li class="stay" data-site-box="stays-m2@section">
       <div class="m-frame stay__frame"><img src="https://images.unsplash.com/photo-1549278347-3bad8ad0c29b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTF8fG1vZGVybiUyMGNhYmluJTIwbmlnaHQlMjBsaWdodHN8ZW58MXwwfHx8MTc5MTQxMzI3OHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60" alt="A black cabin with a lit glass corner among snowy pines at night" width="1600" height="1067" loading="lazy"></div>
-      <article class="m-surface-2 stay__card" data-8b-box="stays-m1@section">
+      <article class="m-surface-2 stay__card" data-site-box="stays-m1@section">
         <div class="stay__top"><h3 class="stay__name">Rim Cabin</h3><p class="stay__price"><strong>$310</strong> <span class="m-text-5">a night</span></p></div>
         <p class="m-text-5">Black timber, one wall of glass</p>
         <p class="m-text">Long and low against the snow, with the bed facing the glass. Wood stove, rain shower and a deep bath by the window.</p>
-        <ul class="stay__specs" data-8b-items>
+        <ul class="stay__specs" data-site-items>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>34 m² inside</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-5 6-5s6 1.7 6 5M16 5.5a3 3 0 0 1 0 5M18 14c2 .6 3 2.2 3 5"/></svg><span>Sleeps 2</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3.3 0-6-2.4-6-5.6 0-3.6 3.4-5.2 3.4-9.4 2.8 1.6 4.2 3.8 4.2 6 1-.6 1.6-1.6 1.8-2.8 1.6 1.6 2.6 3.6 2.6 6.2 0 3.2-2.7 5.6-6 5.6z"/></svg><span>Wood stove</span></li>
@@ -1121,13 +1114,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <a class="m-link" href="#contact">Ask for dates</a>
       </article>
     </li>
-    <li class="stay" data-8b-box="stays-m4@section">
+    <li class="stay" data-site-box="stays-m4@section">
       <div class="m-frame stay__frame"><img srcset="https://images.unsplash.com/photo-1783696521772-e3ba2c4ef0b5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1020&amp;q=60 1020w, https://images.unsplash.com/photo-1783696521772-e3ba2c4ef0b5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60 1290w" sizes="(max-width: 767px) 340px, 101vw" src="https://images.unsplash.com/photo-1783696521772-e3ba2c4ef0b5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60" alt="A geodesic glass dome with a bed inside, glowing at night" width="1600" height="1067" loading="lazy"></div>
-      <article class="m-surface-2 stay__card" data-8b-box="stays-m3@section">
+      <article class="m-surface-2 stay__card" data-site-box="stays-m3@section">
         <div class="stay__top"><h3 class="stay__name">Glass Dome</h3><p class="stay__price"><strong>$260</strong> <span class="m-text-5">a night</span></p></div>
         <p class="m-text-5">Geodesic frame, clear roof panels</p>
         <p class="m-text">The sky is the ceiling. Curtains close the lower panels for privacy; the upper ones stay open all night, right above the pillow.</p>
-        <ul class="stay__specs" data-8b-items>
+        <ul class="stay__specs" data-site-items>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>28 m² inside</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-5 6-5s6 1.7 6 5M16 5.5a3 3 0 0 1 0 5M18 14c2 .6 3 2.2 3 5"/></svg><span>Sleeps 2</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg><span>Telescope</span></li>
@@ -1136,13 +1129,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <a class="m-link" href="#contact">Ask for dates</a>
       </article>
     </li>
-    <li class="stay" data-8b-box="stays-m6@section">
+    <li class="stay" data-site-box="stays-m6@section">
       <div class="m-frame stay__frame"><img srcset="https://images.unsplash.com/photo-1762255126293-7bd86413780d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1020&amp;q=60 1020w, https://images.unsplash.com/photo-1762255126293-7bd86413780d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60 1290w" sizes="(max-width: 767px) 340px, 101vw" src="https://images.unsplash.com/photo-1762255126293-7bd86413780d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60" alt="Inside a curved shell pod, a red sofa facing a long panoramic window" width="1600" height="1067" loading="lazy"></div>
-      <article class="m-surface-2 stay__card" data-8b-box="stays-m5@section">
+      <article class="m-surface-2 stay__card" data-site-box="stays-m5@section">
         <div class="stay__top"><h3 class="stay__name">Shell Pod</h3><p class="stay__price"><strong>$240</strong> <span class="m-text-5">a night</span></p></div>
         <p class="m-text-5">A curved shell with one long window</p>
         <p class="m-text">A smooth white shell turned to the flattest horizon we could find. The window wraps the whole front, so the bed sees from edge to edge.</p>
-        <ul class="stay__specs" data-8b-items>
+        <ul class="stay__specs" data-site-items>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>22 m² inside</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-5 6-5s6 1.7 6 5M16 5.5a3 3 0 0 1 0 5M18 14c2 .6 3 2.2 3 5"/></svg><span>Sleeps 2</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-4 6-6 9-6s6 2 9 6c-3 4-6 6-9 6s-6-2-9-6z"/></svg><span>180° window</span></li>
@@ -1151,13 +1144,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <a class="m-link" href="#contact">Ask for dates</a>
       </article>
     </li>
-    <li class="stay" data-8b-box="stays-m8@section">
+    <li class="stay" data-site-box="stays-m8@section">
       <div class="m-frame stay__frame"><img srcset="https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1020&amp;q=60 1020w, https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60 1290w" sizes="(max-width: 767px) 340px, 101vw" src="https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Z2xhbXBpbmclMjB0ZW50JTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTQxMzI3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1290&amp;q=60" alt="A canvas suite at night, a lamp and a bottle on the bedside table" width="1600" height="1067" loading="lazy"></div>
-      <article class="m-surface-2 stay__card" data-8b-box="stays-m7@section">
+      <article class="m-surface-2 stay__card" data-site-box="stays-m7@section">
         <div class="stay__top"><h3 class="stay__name">Canvas Suite</h3><p class="stay__price"><strong>$190</strong> <span class="m-text-5">a night</span></p></div>
         <p class="m-text-5">Heavy canvas on a timber deck</p>
         <p class="m-text">The warmest way to sleep in a tent: a real bed, a stove, thick rugs and a second room for children. The flap rolls up towards the rim.</p>
-        <ul class="stay__specs" data-8b-items>
+        <ul class="stay__specs" data-site-items>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>40 m² inside</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-5 6-5s6 1.7 6 5M16 5.5a3 3 0 0 1 0 5M18 14c2 .6 3 2.2 3 5"/></svg><span>Sleeps 4</span></li>
           <li class="m-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3.3 0-6-2.4-6-5.6 0-3.6 3.4-5.2 3.4-9.4 2.8 1.6 4.2 3.8 4.2 6 1-.6 1.6-1.6 1.8-2.8 1.6 1.6 2.6 3.6 2.6 6.2 0 3.2-2.7 5.6-6 5.6z"/></svg><span>Tent stove</span></li>
@@ -1170,13 +1163,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- night: one night in five stages; the section ground follows the sky from last light to first light (animation: scene:night) -->
-<section id="night" data-8b-section="night" aria-labelledby="night-title">
+<section id="night" data-site-section="night" aria-labelledby="night-title">
   <div class="night__ground" aria-hidden="true"></div>
   <div class="night__head">
-    <h2 class="m-text-3" id="night-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">One Night,<br> Five Lights</h2>
+    <h2 class="m-text-3" id="night-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">One Night,<br> Five Lights</h2>
     <p class="m-text-6">A night on a ridge is not dark all at once. It goes in stages, and we built the stay around them, from the hour you arrive to the coffee on the deck.</p>
   </div>
-  <ol class="night__list" data-8b-items>
+  <ol class="night__list" data-site-items>
     <li class="moment" data-light="dusk">
       <div class="m-frame moment__frame"><img src="https://images.unsplash.com/photo-1532260159992-05862a94e27f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTJ8fGdsYW1waW5nJTIwZHVza3xlbnwxfDB8fHwxNzkxNDEzMjcwfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=690&amp;q=60" alt="Two tents on a grassy ridge above a valley at dusk" width="1600" height="1067" loading="lazy"></div>
       <div class="moment__copy">
@@ -1221,28 +1214,28 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- table: the supper box: a photo, a frosted Fire Kitchen card and a Tonight's Box list with a price -->
-<section id="table" data-8b-section="table" aria-labelledby="table-title">
+<section id="table" data-site-section="table" aria-labelledby="table-title">
   <div class="table__head">
-    <h2 class="m-text-3" id="table-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">Supper Comes<br> Up The Ridge</h2>
+    <h2 class="m-text-3" id="table-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">Supper Comes<br> Up The Ridge</h2>
     <p class="m-text-6">No restaurant and no dining room. At six a host drives up with a box from the camp kitchen: something to grill, something for the coals, bread from the valley and breakfast for the morning.</p>
   </div>
   <div class="table__stage">
-    <div class="m-frame table__frame" data-8b-motion="horizon" data-8b-enter="86%"><img src="https://images.unsplash.com/photo-1784034751882-3db1bb6095a4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8b3V0ZG9vciUyMGRpbm5lciUyMHRhYmxlJTIwZHVza3xlbnwxfDB8fHwxNzkxNDEzMzQ4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1150&amp;q=60" alt="Hosts setting out food on a long outdoor table on a deck above the hills" width="1600" height="1200" loading="lazy"></div>
-    <article class="m-surface table__kitchen" data-8b-motion="frost" style="--frost-translate-x-from: -56px" data-8b-enter="86%">
+    <div class="m-frame table__frame" data-site-motion="horizon" data-site-enter="86%"><img src="https://images.unsplash.com/photo-1784034751882-3db1bb6095a4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8b3V0ZG9vciUyMGRpbm5lciUyMHRhYmxlJTIwZHVza3xlbnwxfDB8fHwxNzkxNDEzMzQ4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1150&amp;q=60" alt="Hosts setting out food on a long outdoor table on a deck above the hills" width="1600" height="1200" loading="lazy"></div>
+    <article class="m-surface table__kitchen" data-site-motion="frost" style="--frost-translate-x-from: -56px" data-site-enter="86%">
       <h3 class="m-text-4">The Fire Kitchen</h3>
       <p class="m-text">Cooked on each ridge from what the valley farms bring up that week. Tell us what you do not eat when you book.</p>
       <div class="table__count">
         <p><span class="table__figure">6 pm</span><span class="m-text-5">delivered to your deck</span></p>
-        <ul class="table__thumbs" data-8b-items>
+        <ul class="table__thumbs" data-site-items>
           <li><img src="https://images.unsplash.com/photo-1750271328328-64ebf9c6e0b0?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8b3V0ZG9vciUyMGRpbm5lciUyMHRhYmxlJTIwZHVza3xlbnwxfDB8fHwxNzkxNDEzMzQ4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=100&amp;q=60" alt="Grilled sausages and a lantern on a table at night" width="1600" height="1067" loading="lazy"></li>
           <li><img src="https://images.unsplash.com/photo-1696347826892-8012bbaa55f9?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8Y2FtcGZpcmUlMjBuaWdodCUyMGRlc2VydHxlbnwxfDB8fHwxNzkxNDEzMzQ0fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=720&amp;q=60" alt="A fire burning under a rock at dusk" width="1600" height="1021" loading="lazy"></li>
         </ul>
         <a class="m-icon" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr-only">Add supper to a stay</span></a>
       </div>
     </article>
-    <article class="m-surface-2 table__box" data-8b-motion="frost" style="--frost-translate-x-from: 56px" data-8b-enter="86%">
+    <article class="m-surface-2 table__box" data-site-motion="frost" style="--frost-translate-x-from: 56px" data-site-enter="86%">
       <h3 class="m-text-4">Tonight's Box</h3>
-      <ul class="table__items" data-8b-items>
+      <ul class="table__items" data-site-items>
         <li><span>Lamb and rosemary skewers for the fire</span><span>Grill</span></li>
         <li><span>Squash baked in the coals, chili butter</span><span>Coals</span></li>
         <li><span>Sourdough and greens from the valley</span><span>Table</span></li>
@@ -1255,12 +1248,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- hosts: four hosts, one per ridge, as tall pill portraits (animation: scene:hosts) -->
-<section id="hosts" data-8b-section="hosts" aria-labelledby="hosts-title">
+<section id="hosts" data-site-section="hosts" aria-labelledby="hosts-title">
   <div class="hosts__head">
-    <h2 class="m-text-3" id="hosts-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">One Host<br> Per Ridge</h2>
+    <h2 class="m-text-3" id="hosts-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">One Host<br> Per Ridge</h2>
     <p class="m-text-6">Each ridge has one person who knows its roads, its weather and its sky. They meet you at the gate, bring supper up at six and keep their phone on all night.</p>
   </div>
-  <ul class="hosts__list" data-8b-items>
+  <ul class="hosts__list" data-site-items>
     <li class="host">
       <div class="host__photo"><img src="https://images.unsplash.com/photo-1605762830970-ab1104c9b0a6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8d29tYW4lMjBoaWtlciUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDF8fHwxNzkxNDEzMzcyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=330&amp;q=60" alt="Mara smiling in a blue jacket on a granite ledge" width="1600" height="2178" loading="lazy" style="object-position: 52% 30%"></div>
       <h3 class="m-text-4">Mara Quint</h3>
@@ -1285,13 +1278,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- pledge: five dark-sky rules as large lines that burn ember and switch off as they pass the middle of the screen (animation: scene:pledge) -->
-<section id="pledge" data-8b-section="pledge" aria-labelledby="pledge-title">
+<section id="pledge" data-site-section="pledge" aria-labelledby="pledge-title">
   <div class="pledge__inner">
     <div class="pledge__head">
-      <h2 class="m-text-3" id="pledge-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">We Keep<br> It Dark</h2>
+      <h2 class="m-text-3" id="pledge-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">We Keep<br> It Dark</h2>
       <p class="m-text-6">A dark sky is the one thing we could never build back. These rules hold on every ridge, and they are written into our leases with the land.</p>
     </div>
-    <ol class="pledge__rules" data-8b-items>
+    <ol class="pledge__rules" data-site-items>
       <li class="pledge__rule"><p class="m-text-4 pledge__line">No light above knee height, anywhere on the ridge.</p><p class="m-text pledge__note">Path lamps point at the ground and stop at your ankles.</p></li>
       <li class="pledge__rule"><p class="m-text-4 pledge__line">Amber bulbs only, and few of them.</p><p class="m-text pledge__note">Warm, dim glass that leaves your night vision alone.</p></li>
       <li class="pledge__rule"><p class="m-text-4 pledge__line">Shared lamps go off at ten, every night.</p><p class="m-text pledge__note">Your own lamps stay yours, on a timer you can override.</p></li>
@@ -1302,20 +1295,20 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- arrival: a road photo with a frosted three-step route card and a shuttle note -->
-<section id="arrival" data-8b-section="arrival" aria-labelledby="arrival-title">
+<section id="arrival" data-site-section="arrival" aria-labelledby="arrival-title">
   <div class="arrival__head">
-    <h2 class="m-text-3" id="arrival-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">The Last<br> Six Miles</h2>
+    <h2 class="m-text-3" id="arrival-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">The Last<br> Six Miles</h2>
     <p class="m-text-6">Every ridge is a drive from a small airport and a short stretch of gravel from the last paved road. Leave the city by lunch and you are on the deck before the light goes.</p>
   </div>
   <div class="arrival__stage">
-    <div class="m-frame arrival__frame" data-8b-motion="horizon" data-8b-enter="86%"><img src="https://images.unsplash.com/photo-1617914373988-caa09cb61ca3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z3JhdmVsJTIwcm9hZCUyMGRlc2VydCUyMG1vdW50YWluc3xlbnwxfDB8fHwxNzkxNDEzNjA4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=910&amp;q=60" alt="An empty two-lane road curving towards a snow-capped range in the evening" width="1600" height="1067" loading="lazy"></div>
+    <div class="m-frame arrival__frame" data-site-motion="horizon" data-site-enter="86%"><img src="https://images.unsplash.com/photo-1617914373988-caa09cb61ca3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z3JhdmVsJTIwcm9hZCUyMGRlc2VydCUyMG1vdW50YWluc3xlbnwxfDB8fHwxNzkxNDEzNjA4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=910&amp;q=60" alt="An empty two-lane road curving towards a snow-capped range in the evening" width="1600" height="1067" loading="lazy"></div>
     <div class="arrival__side">
-      <ol class="m-surface arrival__route" data-8b-motion="frost" data-8b-items style="--frost-translate-x-from: 56px" data-8b-enter="86%">
+      <ol class="m-surface arrival__route" data-site-motion="frost" data-site-items style="--frost-translate-x-from: 56px" data-site-enter="86%">
         <li class="arrival__leg"><span class="arrival__step">1</span><h3 class="m-text-4">Fly in small</h3><p class="m-text">Reno, Las Vegas, St. George or Flagstaff, depending on the ridge. Any car will do; four-wheel drive only from December to March.</p></li>
         <li class="arrival__leg"><span class="arrival__step">2</span><h3 class="m-text-4">Take the two-lane road</h3><p class="m-text">Two to four hours of open highway. Fill the tank in the last town; we send you its name and its best pie.</p></li>
         <li class="arrival__leg"><span class="arrival__step">3</span><h3 class="m-text-4">Six miles of gravel</h3><p class="m-text">Graded, slow and beautiful. Your host meets you at the gate and brings your bags up on a cart.</p></li>
       </ol>
-      <div class="arrival__note" data-8b-motion="frost" style="--frost-translate-x-from: 56px" data-8b-enter="86%">
+      <div class="arrival__note" data-site-motion="frost" style="--frost-translate-x-from: 56px" data-site-enter="86%">
         <p class="m-text">No car? The shuttle leaves the last town at 2 pm on Fridays and Sundays.</p>
         <a class="m-btn" href="#contact"><span class="m-btn__label"><span class="m-btn__text">Book a seat</span></span><span class="m-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
       </div>
@@ -1324,14 +1317,14 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- notes: six guestbook notes as frosted cards drifting at three speeds over a night photo (animation: scene:notes) -->
-<section id="notes" data-8b-section="notes" aria-labelledby="notes-title">
+<section id="notes" data-site-section="notes" aria-labelledby="notes-title">
   <div class="notes__stage">
     <img class="notes__photo" src="https://images.unsplash.com/photo-1675889336585-a50144866e5f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8YmVkJTIwd2luZG93JTIwbW91bnRhaW4lMjB2aWV3fGVufDF8MHx8fDE3OTE0MTMzNDl8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" alt="" width="1600" height="1067" loading="lazy">
     <div class="notes__head">
       <h2 class="m-text-3" id="notes-title">Left In<br> The Guestbook</h2>
       <p class="m-text-6">Every stay has a paper guestbook by the bed. A few of the things people wrote in it this year.</p>
     </div>
-    <ul class="notes__list" data-8b-items>
+    <ul class="notes__list" data-site-items>
       <li class="m-surface-2 note"><blockquote><p class="m-text">We meant to read. We lay on the deck until two and never opened a book.</p></blockquote><p class="m-text-5">Ines and Tom · Red Bench, February</p></li>
       <li class="m-surface-2 note"><blockquote><p class="m-text">My daughter asked why the sky at home is broken. I did not have a good answer.</p></blockquote><p class="m-text-5">Priya · Juniper Mesa, October</p></li>
       <li class="m-surface-2 note"><blockquote><p class="m-text">Snowed in for a day with a stove, a bath and Mara's soup. Best day of the year.</p></blockquote><p class="m-text-5">Daniel · Snowline, January</p></li>
@@ -1343,19 +1336,19 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- faq: a host photo and phone line at the left, six questions at the right (native <details>) -->
-<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" data-site-section="faq" aria-labelledby="faq-title">
   <div class="faq__inner">
     <div class="faq__side">
-      <h2 class="m-text-3" id="faq-title" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">Before You<br> Drive Out</h2>
+      <h2 class="m-text-3" id="faq-title" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">Before You<br> Drive Out</h2>
       <div class="faq__host">
-        <div class="m-frame faq__photo" data-8b-motion="horizon" data-8b-enter="86%"><img src="https://images.unsplash.com/photo-1605762830970-ab1104c9b0a6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8d29tYW4lMjBoaWtlciUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDF8fHwxNzkxNDEzMzcyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=330&amp;q=60" alt="Mara, the Snowline host" width="1600" height="2178" loading="lazy" style="object-position: 52% 30%"></div>
+        <div class="m-frame faq__photo" data-site-motion="horizon" data-site-enter="86%"><img src="https://images.unsplash.com/photo-1605762830970-ab1104c9b0a6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8d29tYW4lMjBoaWtlciUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDF8fHwxNzkxNDEzMzcyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=330&amp;q=60" alt="Mara, the Snowline host" width="1600" height="2178" loading="lazy" style="object-position: 52% 30%"></div>
         <div>
           <p class="m-text">Still unsure about something? Mara answers the phone from eight to eight, every day.</p>
-          <a data-8b-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a>
+          <a data-site-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a>
         </div>
       </div>
     </div>
-    <div class="faq__list" data-8b-items>
+    <div class="faq__list" data-site-items>
       <details class="faq__item"><summary><span class="m-text-4">Is there wifi or phone signal?</span><span class="faq__sign" aria-hidden="true"></span></summary><p class="m-text">Not in the stays. Each ridge has a small cabin at the gate with wifi and a landline for emergencies, and your host is always reachable.</p></details>
       <details class="faq__item"><summary><span class="m-text-4">What happens if it is cloudy?</span><span class="faq__sign" aria-hidden="true"></span></summary><p class="m-text">Clouds come and go fast up here. If a whole stay is overcast, tell us before checkout and we give you a free night to use within a year.</p></details>
       <details class="faq__item"><summary><span class="m-text-4">Are the stays warm in winter?</span><span class="faq__sign" aria-hidden="true"></span></summary><p class="m-text">Yes. Cabins and suites have wood stoves, domes and pods have quiet electric heating and heavy duvets, and every bed has a hot water bottle.</p></details>
@@ -1367,19 +1360,19 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- contact: a booking request form on a card beside phone, email and office; the ground turns from night to dawn rose (animation: scene:contact) -->
-<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+<section id="contact" data-site-section="contact" aria-labelledby="contact-title">
   <div class="contact__ground" aria-hidden="true"></div>
   <div class="contact__inner">
     <div class="contact__side">
       <div class="contact__horizon"><h2 class="m-text-3 contact__title" id="contact-title">Book<br> The Quiet</h2></div>
       <p class="m-text-6">Tell us the ridge, the roof and the nights. A host writes back within a day with dates, the gate code and the name of the last town.</p>
-      <ul class="contact__ways" data-8b-items>
-        <li><span class="m-text-5">Call a host</span><a data-8b-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a></li>
-        <li><span class="m-text-5">Write</span><a data-8b-placeholder="email" class="m-link" href="mailto:stay@farlight.example">stay@farlight.example</a></li>
+      <ul class="contact__ways" data-site-items>
+        <li><span class="m-text-5">Call a host</span><a data-site-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a></li>
+        <li><span class="m-text-5">Write</span><a data-site-placeholder="email" class="m-link" href="mailto:stay@farlight.example">stay@farlight.example</a></li>
         <li><span class="m-text-5">Office</span><span class="m-text">1 Example Street, Bishop, California</span></li>
       </ul>
     </div>
-    <form data-8b-placeholder="form" class="m-surface contact__form" action="#" method="post">
+    <form data-site-placeholder="form" class="m-surface contact__form" action="#" method="post">
       <label class="m-field-2"><span class="m-field-2__label">Your name</span><input class="m-field-2__control" name="name" type="text" autocomplete="name" required></label>
       <label class="m-field-2"><span class="m-field-2__label">Email</span><input class="m-field-2__control" name="email" type="email" autocomplete="email" required></label>
       <label class="m-field-2"><span class="m-field-2__label">Ridge</span><select class="m-field-2__control" id="contact-ridge" name="ridge"><option>Snowline</option><option>Red Bench</option><option>Salt Rim</option><option>Juniper Mesa</option><option>Any ridge</option></select></label>
@@ -1398,14 +1391,14 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </main>
 
 <!-- footer: a short line, link columns, contacts and a huge wordmark -->
-<footer id="footer" data-8b-section="footer">
+<footer id="footer" data-site-section="footer">
   <div class="footer__top">
     <div class="footer__brand">
       <p class="footer__name"><span class="m-mark" aria-hidden="true"></span>Farlight</p>
       <p class="m-text">Glass-walled stays on four dark-sky ridges of the high desert, each one alone with the horizon.</p>
     </div>
     <nav aria-label="Footer">
-      <ul class="footer__links" data-8b-items>
+      <ul class="footer__links" data-site-items>
         <li><a class="m-link" href="#ridges">Ridges</a></li>
         <li><a class="m-link" href="#hosts">Hosts</a></li>
         <li><a class="m-link" href="#stays">Stays</a></li>
@@ -1416,27 +1409,27 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <li><a class="m-link" href="#faq">Questions</a></li>
       </ul>
     </nav>
-    <ul class="footer__contact" data-8b-items>
-      <li><span class="m-text-5">Call a host</span><a data-8b-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a></li>
-      <li><span class="m-text-5">Write</span><a data-8b-placeholder="email" class="m-link" href="mailto:stay@farlight.example">stay@farlight.example</a></li>
+    <ul class="footer__contact" data-site-items>
+      <li><span class="m-text-5">Call a host</span><a data-site-placeholder="phone" class="m-link" href="tel:+17600000000">+1 760 000 0000</a></li>
+      <li><span class="m-text-5">Write</span><a data-site-placeholder="email" class="m-link" href="mailto:stay@farlight.example">stay@farlight.example</a></li>
       <li><span class="m-text-5">Office</span><span class="m-text">1 Example Street, Bishop, California</span></li>
     </ul>
   </div>
-  <p class="m-text-2 footer__word" style="--len:8" data-8b-motion="rise" data-8b-enter="86%" data-8b-split="lines">Farlight</p>
+  <p class="m-text-2 footer__word" style="--len:8" data-site-motion="rise" data-site-enter="86%" data-site-split="lines">Farlight</p>
   <div class="footer__base">
-    <p class="m-text-5">© 2026 Farlight Camps · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+    <p class="m-text-5">© 2026 Farlight Camps</p>
     <a class="m-link m-text-5" href="#opening">Back to the top</a>
   </div>
 </footer>
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1451,17 +1444,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1479,15 +1472,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1527,8 +1520,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1540,11 +1533,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1591,22 +1584,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1617,10 +1610,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1629,14 +1622,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
